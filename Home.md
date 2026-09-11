@@ -4,3 +4,5 @@ Esta é uma aplicação desenvolvida como parte de uma atividade acadêmica na d
 <br>
 <br>
 This application was developed as part of an academic activity in the "Artificial Intelligence" course, taught by Professor Leandro Zerbinatti, in the Bachelor's program in Information Systems at Mackenzie Presbyterian University. The course covers core concepts of Data Science, Exploratory Data Analysis (EDA), and integration with modern Generative Artificial Intelligence models. The project aims to build a data-driven conversational assistant by integrating the Google Gemini API with the Chainlit interface. The application leverages authentic and anonymized transactional records from Instacart, enabling analysts and decision-makers to query, using natural language, real business metrics regarding purchase behavior, repeat order rates, and temporal consumption patterns in online grocery retail. <strong> [en] </strong>
+
+![channels4_banner](https://github.com/user-attachments/assets/1021f93c-13a9-486a-8c5c-80624679bb57)
